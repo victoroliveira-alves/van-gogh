@@ -3,65 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Biografia de van gogh</title>
-    <link rel="stylesheet" href="main.css" />
+    <meta name="theme-color" content="#0b0b12" />
+    <meta name="description" content="Entre nas pinturas de Vincent van Gogh: quatro obras em 3D, contadas de perto, e a história de sua vida." />
+    <title>Van Gogh — sua história</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0b12'/%3E%3Cpath d='M16 6l8 10-8 10-8-10z' fill='%23e8c56a'/%3E%3C/svg%3E" />
+    <link rel="preload" as="image" href="/obras/noite-estrelada/media.webp" type="image/webp" />
   </head>
   <body>
-    <header>
-      <h1>Van Gogh</h1>
-      <p class="subtitulo">sua história</p>
-    </header>
-
-    <main>
-      <section class="galeria">
-        <figure class="quadro">
-          <img src="img/van-gogh1.png" alt="Autorretrato de Vincent van Gogh" id="img" />
-          <figcaption>Vincent van Gogh — autorretrato</figcaption>
-        </figure>
-
-        <p id="texto-principal" class="texto-bloco texto-destaque">
-          Quem foi Van Gogh? Vincent van Gogh foi um pintor holandês considerado
-          um dos artistas mais importantes da história da arte. Ele nasceu em 30
-          de março de 1853, na cidade de Zundert, nos Países Baixos. Van Gogh
-          ficou conhecido por suas pinturas com cores fortes, pinceladas
-          marcantes e grande expressão emocional. Hoje ele é um dos maiores
-          nomes do Pós‑Impressionismo.
-        </p>
-      </section>
-
-      <div class="ornamento" aria-hidden="true"><span>◆</span></div>
-
-      <p class="texto-bloco texto-citacao">
-        Olhe para este céu: não é apenas tinta, é puro movimento. Van Gogh
-        pintou essa vista de sua janela no hospício, trocando a realidade pela
-        emoção. Note os redemoinhos de azul e as estrelas que parecem explodir
-        em amarelo; para ele, a noite era muito mais viva que o dia. O cipreste
-        escuro à esquerda liga a terra ao céu, como uma chama silenciosa. É o
-        retrato de uma mente turbulenta buscando conexão com o infinito.
-        Sintético, vibrante e eterno.
-      </p>
-
-      <div class="ornamento" aria-hidden="true"><span>◆</span></div>
-
-      <p class="texto-bloco">
-        A história de sua vida Van Gogh não começou sua vida como artista.
-        Quando jovem, trabalhou como vendedor de arte e também tentou seguir
-        carreira religiosa. Durante algum tempo, ele atuou como missionário
-        entre trabalhadores pobres. Porém, após muitas dificuldades pessoais e
-        profissionais, decidiu dedicar sua vida à pintura por volta dos 27
-        anos. Mesmo tendo produzido mais de 2.000 obras, incluindo cerca de
-        900 pinturas, Van Gogh teve pouco reconhecimento enquanto estava vivo.
-        Ele enfrentou muitos problemas emocionais e financeiros, contando
-        principalmente com o apoio de seu irmão, Theo van Gogh. Durante sua
-        vida, ele viveu em diferentes cidades da Europa, incluindo Paris e
-        Arles. Em Arles, produziu algumas de suas obras mais famosas e tentou
-        criar uma comunidade de artistas junto com o pintor Paul Gauguin. No
-        entanto, a convivência entre os dois foi difícil e terminou em
-        conflito.
-      </p>
-
-      <button id="btn-proximo" class="btn-topo">próximo</button>
-    </main>
-    <script src="app.js"></script>
+    <div id="root"></div>
+    <noscript>Este site precisa de JavaScript para mostrar as obras.</noscript>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

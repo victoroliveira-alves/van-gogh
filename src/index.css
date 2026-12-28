@@ -1,0 +1,73 @@
+@import 'tailwindcss';
+
+/* A identidade do site: mesmas cores, fontes e vidro escuro desde a primeira versão */
+@theme {
+  --font-titulo: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif;
+  --font-texto: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --color-dourado: #e8c56a;
+  --color-noite: #0b0b12;
+  --color-creme: #f3efe6;
+  --ease-pouso: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    background: var(--color-noite);
+    color-scheme: dark;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply font-texto text-white/93 leading-relaxed antialiased;
+  }
+  ::selection {
+    background: rgb(232 197 106 / 0.35);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-dourado);
+    outline-offset: 4px;
+  }
+  [tabindex='-1']:focus-visible {
+    outline: none;
+  }
+}
+
+@utility vidro {
+  background: rgb(11 11 18 / 0.66);
+  border: 1px solid rgb(255 255 255 / 0.16);
+  border-radius: 16px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 14px 34px rgb(0 0 0 / 0.45);
+}
+
+@utility versalete {
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+/* Os textos chegam com calma quando entram na tela */
+@utility surge {
+  opacity: 0;
+  translate: 0 1.75rem;
+  transition:
+    opacity 0.9s var(--ease-pouso),
+    translate 0.9s var(--ease-pouso);
+  &[data-visto] {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@keyframes descer {
+  0% { transform: scaleY(0); transform-origin: top; }
+  45% { transform: scaleY(1); transform-origin: top; }
+  55% { transform: scaleY(1); transform-origin: bottom; }
+  100% { transform: scaleY(0); transform-origin: bottom; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation: none !important;
+    transition-duration: 0.01ms !important;
+  }
+}
